@@ -1,6 +1,161 @@
 {
-  "vix": "18.60",
+  "vix": "18.46",
   "isHostile": false,
-  "timestamp": "2026-12-02T17:46:17.884Z",
-  "signals": []
+  "timestamp": "2026-12-03T21:44:24.784Z",
+  "signals": [
+    {
+      "ticker": "AXTA",
+      "price": "38.43",
+      "dayChange": "+1.26%",
+      "ema20": "36.41",
+      "stopLoss": "35.74",
+      "dollarRisk": "2.69",
+      "volumeSpike": "1.8x",
+      "rawVolume": "2.37M",
+      "avgVolumeStr": "1.33M"
+    },
+    {
+      "ticker": "BAH",
+      "price": "98.06",
+      "dayChange": "+11.34%",
+      "ema20": "86.54",
+      "stopLoss": "91.20",
+      "dollarRisk": "6.86",
+      "volumeSpike": "2.7x",
+      "rawVolume": "3.85M",
+      "avgVolumeStr": "1.45M"
+    },
+    {
+      "ticker": "CVLT",
+      "price": "174.48",
+      "dayChange": "+7.51%",
+      "ema20": "159.83",
+      "stopLoss": "162.27",
+      "dollarRisk": "12.21",
+      "volumeSpike": "2.2x",
+      "rawVolume": "1.25M",
+      "avgVolumeStr": "0.57M"
+    },
+    {
+      "ticker": "ELAN",
+      "price": "27.27",
+      "dayChange": "+1.64%",
+      "ema20": "26.02",
+      "stopLoss": "25.36",
+      "dollarRisk": "1.91",
+      "volumeSpike": "1.5x",
+      "rawVolume": "8.96M",
+      "avgVolumeStr": "5.78M"
+    },
+    {
+      "ticker": "KD",
+      "price": "17.28",
+      "dayChange": "+3.16%",
+      "ema20": "16.04",
+      "stopLoss": "16.07",
+      "dollarRisk": "1.21",
+      "volumeSpike": "1.6x",
+      "rawVolume": "4.06M",
+      "avgVolumeStr": "2.54M"
+    },
+    {
+      "ticker": "LSCC",
+      "price": "143.97",
+      "dayChange": "+18.09%",
+      "ema20": "113.53",
+      "stopLoss": "133.89",
+      "dollarRisk": "10.08",
+      "volumeSpike": "4.4x",
+      "rawVolume": "11.13M",
+      "avgVolumeStr": "2.55M"
+    },
+    {
+      "ticker": "QLYS",
+      "price": "243.70",
+      "dayChange": "+15.37%",
+      "ema20": "202.52",
+      "stopLoss": "226.64",
+      "dollarRisk": "17.06",
+      "volumeSpike": "1.6x",
+      "rawVolume": "1.16M",
+      "avgVolumeStr": "0.73M"
+    },
+    {
+      "ticker": "TOST",
+      "price": "35.63",
+      "dayChange": "+1.57%",
+      "ema20": "33.96",
+      "stopLoss": "33.14",
+      "dollarRisk": "2.49",
+      "volumeSpike": "1.5x",
+      "rawVolume": "10.97M",
+      "avgVolumeStr": "7.18M"
+    },
+    {
+      "ticker": "AMRX",
+      "price": "23.46",
+      "dayChange": "+1.21%",
+      "ema20": "21.67",
+      "stopLoss": "21.82",
+      "dollarRisk": "1.64",
+      "volumeSpike": "1.8x",
+      "rawVolume": "3.39M",
+      "avgVolumeStr": "1.92M"
+    },
+    {
+      "ticker": "ATEN",
+      "price": "34.35",
+      "dayChange": "+0.12%",
+      "ema20": "30.88",
+      "stopLoss": "31.95",
+      "dollarRisk": "2.40",
+      "volumeSpike": "2.7x",
+      "rawVolume": "3.19M",
+      "avgVolumeStr": "1.20M"
+    },
+    {
+      "ticker": "LQDA",
+      "price": "60.91",
+      "dayChange": "+0.10%",
+      "ema20": "55.06",
+      "stopLoss": "56.65",
+      "dollarRisk": "4.26",
+      "volumeSpike": "1.8x",
+      "rawVolume": "2.65M",
+      "avgVolumeStr": "1.48M"
+    },
+    {
+      "ticker": "NSIT",
+      "price": "165.18",
+      "dayChange": "+3.40%",
+      "ema20": "160.54",
+      "stopLoss": "153.62",
+      "dollarRisk": "11.56",
+      "volumeSpike": "2.0x",
+      "rawVolume": "1.14M",
+      "avgVolumeStr": "0.56M"
+    },
+    {
+      "ticker": "OSW",
+      "price": "32.56",
+      "dayChange": "+0.87%",
+      "ema20": "30.95",
+      "stopLoss": "30.28",
+      "dollarRisk": "2.28",
+      "volumeSpike": "1.6x",
+      "rawVolume": "1.18M",
+      "avgVolumeStr": "0.76M"
+    },
+    {
+      "ticker": "VIRT",
+      "price": "59.60",
+      "dayChange": "+4.51%",
+      "ema20": "57.54",
+      "stopLoss": "55.43",
+      "dollarRisk": "4.17",
+      "volumeSpike": "1.7x",
+      "rawVolume": "2.36M",
+      "avgVolumeStr": "1.38M"
+    }
+  ]
 }
