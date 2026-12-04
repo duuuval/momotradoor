@@ -1,7 +1,7 @@
 {
-  "vix": "18.46",
+  "vix": "20.54",
   "isHostile": false,
-  "timestamp": "2026-12-03T21:44:24.784Z",
+  "timestamp": "2026-12-04T11:14:25.093Z",
   "signals": [
     {
       "ticker": "AXTA",
@@ -26,6 +26,17 @@
       "avgVolumeStr": "1.45M"
     },
     {
+      "ticker": "CHYM",
+      "price": "35.51",
+      "dayChange": "+1.89%",
+      "ema20": "32.75",
+      "stopLoss": "33.02",
+      "dollarRisk": "2.49",
+      "volumeSpike": "1.5x",
+      "rawVolume": "9.91M",
+      "avgVolumeStr": "6.60M"
+    },
+    {
       "ticker": "CVLT",
       "price": "174.48",
       "dayChange": "+7.51%",
@@ -43,7 +54,7 @@
       "ema20": "26.02",
       "stopLoss": "25.36",
       "dollarRisk": "1.91",
-      "volumeSpike": "1.5x",
+      "volumeSpike": "1.6x",
       "rawVolume": "8.96M",
       "avgVolumeStr": "5.78M"
     },
@@ -55,7 +66,7 @@
       "stopLoss": "16.07",
       "dollarRisk": "1.21",
       "volumeSpike": "1.6x",
-      "rawVolume": "4.06M",
+      "rawVolume": "4.07M",
       "avgVolumeStr": "2.54M"
     },
     {
@@ -143,7 +154,7 @@
       "stopLoss": "30.28",
       "dollarRisk": "2.28",
       "volumeSpike": "1.6x",
-      "rawVolume": "1.18M",
+      "rawVolume": "1.20M",
       "avgVolumeStr": "0.76M"
     },
     {
