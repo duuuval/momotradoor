@@ -1,172 +1,29 @@
 {
-  "vix": "21.45",
-  "isHostile": false,
-  "timestamp": "2026-12-10T10:40:25.698Z",
+  "vix": "25.67",
+  "isHostile": true,
+  "timestamp": "2026-12-11T11:43:51.838Z",
   "signals": [
     {
-      "ticker": "AAON",
-      "price": "89.95",
-      "dayChange": "+4.00%",
-      "ema20": "79.87",
-      "stopLoss": "83.65",
-      "dollarRisk": "6.30",
-      "volumeSpike": "1.9x",
-      "rawVolume": "2.39M",
-      "avgVolumeStr": "1.25M"
-    },
-    {
-      "ticker": "ACM",
-      "price": "85.64",
-      "dayChange": "+0.47%",
-      "ema20": "80.48",
-      "stopLoss": "79.65",
-      "dollarRisk": "5.99",
-      "volumeSpike": "1.6x",
-      "rawVolume": "2.52M",
-      "avgVolumeStr": "1.58M"
-    },
-    {
-      "ticker": "CHWY",
-      "price": "26.38",
-      "dayChange": "+28.25%",
-      "ema20": "21.12",
-      "stopLoss": "24.53",
-      "dollarRisk": "1.85",
-      "volumeSpike": "5.9x",
-      "rawVolume": "48.81M",
-      "avgVolumeStr": "8.28M"
-    },
-    {
-      "ticker": "CTRE",
-      "price": "38.51",
-      "dayChange": "+0.13%",
-      "ema20": "38.00",
-      "stopLoss": "35.81",
-      "dollarRisk": "2.70",
-      "volumeSpike": "1.6x",
-      "rawVolume": "4.85M",
-      "avgVolumeStr": "2.97M"
-    },
-    {
-      "ticker": "OC",
-      "price": "136.99",
-      "dayChange": "+4.40%",
-      "ema20": "122.03",
-      "stopLoss": "127.40",
-      "dollarRisk": "9.59",
-      "volumeSpike": "2.4x",
-      "rawVolume": "2.87M",
-      "avgVolumeStr": "1.22M"
-    },
-    {
-      "ticker": "RRX",
-      "price": "176.01",
-      "dayChange": "+3.01%",
-      "ema20": "166.84",
-      "stopLoss": "163.69",
-      "dollarRisk": "12.32",
-      "volumeSpike": "1.8x",
-      "rawVolume": "1.73M",
-      "avgVolumeStr": "0.98M"
-    },
-    {
-      "ticker": "CON",
-      "price": "44.04",
-      "dayChange": "+0.82%",
-      "ema20": "42.96",
-      "stopLoss": "40.96",
-      "dollarRisk": "3.08",
-      "volumeSpike": "1.6x",
-      "rawVolume": "1.43M",
-      "avgVolumeStr": "0.90M"
-    },
-    {
-      "ticker": "CURB",
-      "price": "29.36",
-      "dayChange": "+1.17%",
-      "ema20": "29.02",
-      "stopLoss": "27.30",
-      "dollarRisk": "2.06",
-      "volumeSpike": "1.7x",
-      "rawVolume": "1.74M",
-      "avgVolumeStr": "1.02M"
-    },
-    {
-      "ticker": "EYE",
-      "price": "18.86",
-      "dayChange": "+6.13%",
-      "ema20": "17.81",
-      "stopLoss": "17.54",
-      "dollarRisk": "1.32",
-      "volumeSpike": "1.6x",
-      "rawVolume": "2.79M",
-      "avgVolumeStr": "1.73M"
-    },
-    {
-      "ticker": "NATL",
-      "price": "49.80",
-      "dayChange": "+0.32%",
-      "ema20": "48.87",
-      "stopLoss": "46.31",
-      "dollarRisk": "3.49",
-      "volumeSpike": "1.8x",
-      "rawVolume": "1.61M",
-      "avgVolumeStr": "0.89M"
-    },
-    {
-      "ticker": "QNST",
-      "price": "22.45",
-      "dayChange": "+1.58%",
-      "ema20": "19.53",
-      "stopLoss": "20.88",
-      "dollarRisk": "1.57",
-      "volumeSpike": "2.5x",
-      "rawVolume": "1.92M",
-      "avgVolumeStr": "0.77M"
-    },
-    {
-      "ticker": "RAL",
-      "price": "74.11",
-      "dayChange": "+1.97%",
-      "ema20": "70.60",
-      "stopLoss": "68.92",
-      "dollarRisk": "5.19",
-      "volumeSpike": "1.5x",
-      "rawVolume": "1.90M",
-      "avgVolumeStr": "1.26M"
-    },
-    {
-      "ticker": "RUSHA",
-      "price": "49.15",
-      "dayChange": "+0.66%",
-      "ema20": "46.56",
-      "stopLoss": "45.71",
-      "dollarRisk": "3.44",
-      "volumeSpike": "1.8x",
-      "rawVolume": "1.18M",
-      "avgVolumeStr": "0.64M"
-    },
-    {
-      "ticker": "RXO",
-      "price": "29.52",
-      "dayChange": "+0.14%",
-      "ema20": "29.00",
-      "stopLoss": "27.45",
-      "dollarRisk": "2.07",
-      "volumeSpike": "3.3x",
-      "rawVolume": "10.03M",
-      "avgVolumeStr": "3.04M"
+      "ticker": "SPHR",
+      "price": "145.05",
+      "dayChange": "+2.59%",
+      "ema20": "133.13",
+      "stopLoss": "134.90",
+      "dollarRisk": "10.15",
+      "volumeSpike": "2.9x",
+      "rawVolume": "1.80M",
+      "avgVolumeStr": "0.62M"
     },
     {
       "ticker": "UNFI",
-      "price": "55.60",
-      "dayChange": "+0.38%",
-      "ema20": "50.17",
-      "stopLoss": "51.71",
-      "dollarRisk": "3.89",
-      "volumeSpike": "1.7x",
-      "rawVolume": "1.10M",
-      "avgVolumeStr": "0.66M"
+      "price": "56.28",
+      "dayChange": "+1.22%",
+      "ema20": "50.75",
+      "stopLoss": "52.34",
+      "dollarRisk": "3.94",
+      "volumeSpike": "1.5x",
+      "rawVolume": "1.11M",
+      "avgVolumeStr": "0.74M"
     }
   ]
 }
