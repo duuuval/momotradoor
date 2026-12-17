@@ -1,62 +1,106 @@
 {
-  "vix": "24.19",
+  "vix": "23.77",
   "isHostile": true,
-  "timestamp": "2026-12-16T09:59:39.516Z",
+  "timestamp": "2026-12-17T02:44:01.648Z",
   "signals": [
     {
-      "ticker": "MOH",
-      "price": "213.90",
-      "dayChange": "+1.94%",
-      "ema20": "209.09",
-      "stopLoss": "198.93",
-      "dollarRisk": "14.97",
-      "volumeSpike": "1.9x",
-      "rawVolume": "1.13M",
-      "avgVolumeStr": "0.59M"
+      "ticker": "HRB",
+      "price": "48.46",
+      "dayChange": "+4.33%",
+      "ema20": "48.43",
+      "stopLoss": "45.07",
+      "dollarRisk": "3.39",
+      "volumeSpike": "1.7x",
+      "rawVolume": "3.67M",
+      "avgVolumeStr": "2.14M"
     },
     {
-      "ticker": "OHI",
-      "price": "48.22",
-      "dayChange": "+1.13%",
-      "ema20": "47.60",
-      "stopLoss": "44.84",
-      "dollarRisk": "3.38",
+      "ticker": "OC",
+      "price": "129.07",
+      "dayChange": "+2.65%",
+      "ema20": "124.45",
+      "stopLoss": "120.04",
+      "dollarRisk": "9.03",
       "volumeSpike": "1.5x",
-      "rawVolume": "2.80M",
-      "avgVolumeStr": "1.83M"
+      "rawVolume": "2.37M",
+      "avgVolumeStr": "1.58M"
     },
     {
-      "ticker": "VNO",
-      "price": "37.15",
-      "dayChange": "+1.59%",
-      "ema20": "35.38",
-      "stopLoss": "34.55",
-      "dollarRisk": "2.60",
+      "ticker": "ALKS",
+      "price": "67.91",
+      "dayChange": "+27.20%",
+      "ema20": "52.33",
+      "stopLoss": "63.16",
+      "dollarRisk": "4.75",
+      "volumeSpike": "5.9x",
+      "rawVolume": "11.74M",
+      "avgVolumeStr": "1.98M"
+    },
+    {
+      "ticker": "ENOV",
+      "price": "28.28",
+      "dayChange": "+6.68%",
+      "ema20": "27.23",
+      "stopLoss": "26.30",
+      "dollarRisk": "1.98",
       "volumeSpike": "1.6x",
-      "rawVolume": "4.02M",
-      "avgVolumeStr": "2.46M"
+      "rawVolume": "1.33M",
+      "avgVolumeStr": "0.81M"
     },
     {
-      "ticker": "CZR",
-      "price": "29.38",
-      "dayChange": "+0.03%",
-      "ema20": "29.35",
-      "stopLoss": "27.32",
-      "dollarRisk": "2.06",
+      "ticker": "IRDM",
+      "price": "48.46",
+      "dayChange": "+0.77%",
+      "ema20": "45.87",
+      "stopLoss": "45.07",
+      "dollarRisk": "3.39",
+      "volumeSpike": "12.0x",
+      "rawVolume": "12.29M",
+      "avgVolumeStr": "1.02M"
+    },
+    {
+      "ticker": "MKTX",
+      "price": "166.93",
+      "dayChange": "+0.63%",
+      "ema20": "165.78",
+      "stopLoss": "155.24",
+      "dollarRisk": "11.69",
+      "volumeSpike": "2.3x",
+      "rawVolume": "1.57M",
+      "avgVolumeStr": "0.67M"
+    },
+    {
+      "ticker": "PRVA",
+      "price": "26.96",
+      "dayChange": "+1.13%",
+      "ema20": "26.00",
+      "stopLoss": "25.07",
+      "dollarRisk": "1.89",
+      "volumeSpike": "1.7x",
+      "rawVolume": "2.36M",
+      "avgVolumeStr": "1.42M"
+    },
+    {
+      "ticker": "RELY",
+      "price": "24.94",
+      "dayChange": "+5.14%",
+      "ema20": "23.78",
+      "stopLoss": "23.19",
+      "dollarRisk": "1.75",
+      "volumeSpike": "1.7x",
+      "rawVolume": "6.05M",
+      "avgVolumeStr": "3.56M"
+    },
+    {
+      "ticker": "SONO",
+      "price": "19.14",
+      "dayChange": "+5.92%",
+      "ema20": "18.37",
+      "stopLoss": "17.80",
+      "dollarRisk": "1.34",
       "volumeSpike": "1.6x",
-      "rawVolume": "4.51M",
-      "avgVolumeStr": "2.87M"
-    },
-    {
-      "ticker": "LRN",
-      "price": "81.54",
-      "dayChange": "+1.35%",
-      "ema20": "80.13",
-      "stopLoss": "75.83",
-      "dollarRisk": "5.71",
-      "volumeSpike": "2.1x",
-      "rawVolume": "1.38M",
-      "avgVolumeStr": "0.65M"
+      "rawVolume": "2.55M",
+      "avgVolumeStr": "1.57M"
     }
   ]
 }
