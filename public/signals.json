@@ -1,18 +1,40 @@
 {
-  "vix": "17.00",
+  "vix": "17.35",
   "isHostile": false,
-  "timestamp": "2026-12-22T03:31:10.451Z",
+  "timestamp": "2026-12-23T02:46:05.133Z",
   "signals": [
     {
-      "ticker": "RAL",
-      "price": "79.77",
-      "dayChange": "+0.71%",
-      "ema20": "72.66",
-      "stopLoss": "74.19",
-      "dollarRisk": "5.58",
-      "volumeSpike": "2.6x",
-      "rawVolume": "3.54M",
-      "avgVolumeStr": "1.37M"
+      "ticker": "NEO",
+      "price": "18.92",
+      "dayChange": "+1.61%",
+      "ema20": "17.51",
+      "stopLoss": "17.60",
+      "dollarRisk": "1.32",
+      "volumeSpike": "1.6x",
+      "rawVolume": "3.00M",
+      "avgVolumeStr": "1.94M"
+    },
+    {
+      "ticker": "PRGO",
+      "price": "16.62",
+      "dayChange": "+2.09%",
+      "ema20": "15.86",
+      "stopLoss": "15.46",
+      "dollarRisk": "1.16",
+      "volumeSpike": "1.6x",
+      "rawVolume": "3.39M",
+      "avgVolumeStr": "2.15M"
+    },
+    {
+      "ticker": "VSNT",
+      "price": "41.52",
+      "dayChange": "+11.64%",
+      "ema20": "36.27",
+      "stopLoss": "38.61",
+      "dollarRisk": "2.91",
+      "volumeSpike": "1.8x",
+      "rawVolume": "3.80M",
+      "avgVolumeStr": "2.17M"
     }
   ]
 }
