@@ -1,6 +1,18 @@
 {
-  "vix": "14.82",
+  "vix": "15.43",
   "isHostile": false,
-  "timestamp": "2026-12-26T02:33:54.236Z",
-  "signals": []
+  "timestamp": "2026-12-29T04:23:19.296Z",
+  "signals": [
+    {
+      "ticker": "ANF",
+      "price": "193.04",
+      "dayChange": "+3.57%",
+      "ema20": "179.47",
+      "stopLoss": "179.53",
+      "dollarRisk": "13.51",
+      "volumeSpike": "1.6x",
+      "rawVolume": "1.76M",
+      "avgVolumeStr": "1.11M"
+    }
+  ]
 }
