@@ -1,18 +1,29 @@
 {
-  "vix": "15.43",
+  "vix": "15.55",
   "isHostile": false,
-  "timestamp": "2026-12-29T04:23:19.296Z",
+  "timestamp": "2026-12-30T02:57:36.476Z",
   "signals": [
     {
-      "ticker": "ANF",
-      "price": "193.04",
-      "dayChange": "+3.57%",
-      "ema20": "179.47",
-      "stopLoss": "179.53",
-      "dollarRisk": "13.51",
-      "volumeSpike": "1.6x",
-      "rawVolume": "1.76M",
-      "avgVolumeStr": "1.11M"
+      "ticker": "HLIT",
+      "price": "11.29",
+      "dayChange": "+2.45%",
+      "ema20": "10.83",
+      "stopLoss": "10.50",
+      "dollarRisk": "0.79",
+      "volumeSpike": "3.2x",
+      "rawVolume": "2.55M",
+      "avgVolumeStr": "0.79M"
+    },
+    {
+      "ticker": "YOU",
+      "price": "59.76",
+      "dayChange": "+2.82%",
+      "ema20": "55.14",
+      "stopLoss": "55.58",
+      "dollarRisk": "4.18",
+      "volumeSpike": "1.8x",
+      "rawVolume": "3.97M",
+      "avgVolumeStr": "2.16M"
     }
   ]
 }
