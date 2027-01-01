@@ -1,51 +1,29 @@
 {
-  "vix": "16.82",
+  "vix": "17.69",
   "isHostile": false,
-  "timestamp": "2026-12-31T02:57:50.459Z",
+  "timestamp": "2027-01-01T03:03:44.917Z",
   "signals": [
     {
-      "ticker": "CVLT",
-      "price": "198.36",
-      "dayChange": "+5.28%",
-      "ema20": "177.80",
-      "stopLoss": "184.47",
-      "dollarRisk": "13.89",
-      "volumeSpike": "1.6x",
-      "rawVolume": "1.07M",
-      "avgVolumeStr": "0.68M"
-    },
-    {
-      "ticker": "DUOL",
-      "price": "171.07",
-      "dayChange": "+0.58%",
-      "ema20": "166.63",
-      "stopLoss": "159.10",
-      "dollarRisk": "11.97",
-      "volumeSpike": "2.3x",
-      "rawVolume": "1.91M",
-      "avgVolumeStr": "0.82M"
-    },
-    {
-      "ticker": "QLYS",
-      "price": "256.69",
-      "dayChange": "+3.88%",
-      "ema20": "233.02",
-      "stopLoss": "238.72",
-      "dollarRisk": "17.97",
-      "volumeSpike": "1.6x",
-      "rawVolume": "1.19M",
-      "avgVolumeStr": "0.76M"
-    },
-    {
       "ticker": "AVPT",
-      "price": "22.04",
-      "dayChange": "+13.49%",
-      "ema20": "18.80",
-      "stopLoss": "20.50",
-      "dollarRisk": "1.54",
-      "volumeSpike": "3.6x",
-      "rawVolume": "7.58M",
-      "avgVolumeStr": "2.11M"
+      "price": "22.17",
+      "dayChange": "+0.59%",
+      "ema20": "19.12",
+      "stopLoss": "20.62",
+      "dollarRisk": "1.55",
+      "volumeSpike": "1.5x",
+      "rawVolume": "3.97M",
+      "avgVolumeStr": "2.61M"
+    },
+    {
+      "ticker": "WEN",
+      "price": "10.20",
+      "dayChange": "+3.03%",
+      "ema20": "9.54",
+      "stopLoss": "9.49",
+      "dollarRisk": "0.71",
+      "volumeSpike": "1.6x",
+      "rawVolume": "9.43M",
+      "avgVolumeStr": "6.06M"
     }
   ]
 }
